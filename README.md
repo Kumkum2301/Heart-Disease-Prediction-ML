@@ -1,4 +1,8 @@
 # Heart Disease Prediction using Machine Learning
+## Live Demo
+Try the live application here:
+
+https://kumkum-heart-predictor.streamlit.app/
 
 ## About the Project
 This project predicts the possibility of heart disease using Machine Learning classification algorithms.
